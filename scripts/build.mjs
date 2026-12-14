@@ -24,7 +24,7 @@ const OUT = path.join(ROOT, "assets");
 const only = process.argv[2];
 
 // Section numerals, in reading order.
-const N = { about: 1, work: 2, stack: 3, building: 4, activity: 5 };
+const N = { about: 1, work: 2, stack: 3, activity: 4 };
 const SIZES = [
   ["", false],
   ["-narrow", true],
@@ -74,7 +74,6 @@ if (only === "live") {
   const { about, aboutAlt } = await import("./lib/about.mjs");
   const { workHead } = await import("./lib/work.mjs");
   const { stack, stackAlt } = await import("./lib/stack.mjs");
-  const { building, buildingHead, buildingAlt } = await import("./lib/building.mjs");
   const { footer } = await import("./lib/footer.mjs");
 
   const fonts = await loadFonts();
@@ -92,8 +91,6 @@ if (only === "live") {
     for (const b of projectButtons(item)) each(b.name, (t, narrow) => projectButton(t, f, item, b.link, { narrow, span: b.span }));
   }
   each("stack", (t, narrow) => stack(t, f, content, { narrow, numeral: N.stack }));
-  each("building-head", (t, narrow) => buildingHead(t, f, content, { narrow, numeral: N.building }));
-  each("building", (t, narrow) => building(t, f, content, { narrow }));
   each("footer", (t, narrow) => footer(t, f, content, { narrow }));
   renderLive(f);
 
@@ -109,8 +106,6 @@ if (only === "live") {
     cards: Object.fromEntries(content.work.items.map((it) => [it.slug, cardAlt(it, data)])),
     buttons: Object.fromEntries(content.work.items.flatMap((it) => projectButtons(it).map((b) => [b.name, buttonAlt(it, b.link)]))),
     stack: stackAlt(content),
-    buildingHead: altOf("building-head"),
-    building: buildingAlt(content),
     activity: ledgerAlt(data),
     footer: altOf("footer"),
   };

@@ -191,53 +191,6 @@ export function owlCoin(c, x, y, s, id = "owl", fill = "none") {
 }
 
 /**
- * A laurel wreath, open at the top, tied at the foot. Local box: centre 0, 0;
- * `R` is the radius of the stems.
- */
-export function laurel(c, x, y, R, { fill = "none", leafScale = 1, sweep = 150 } = {}) {
-  let stems = "";
-  let leaves = "";
-  const L = R * 0.3 * leafScale;
-  for (const side of [-1, 1]) {
-    // a: degrees travelled from the foot up one side; 0 is the bottom.
-    const pos = (a) => {
-      const th = ((90 - side * a) * Math.PI) / 180;
-      return [R * Math.cos(th), R * Math.sin(th)];
-    };
-    const pts = [];
-    for (let a = 6; a <= sweep; a += 2) pts.push(pos(a));
-    stems += "M" + pts.map(([px, py]) => `${r1(px)} ${r1(py)}`).join("L");
-    for (let a = 14; a <= sweep - 2; a += 12.5) {
-      const [px, py] = pos(a);
-      const [qx, qy] = pos(a + 1);
-      const tan = (Math.atan2(qy - py, qx - px) * 180) / Math.PI;
-      const len = L * (1 - (a / sweep) * 0.4);
-      for (const out of [1, -1]) {
-        const ang = tan + out * 36;
-        leaves += `<path transform="translate(${r1(px)} ${r1(py)}) rotate(${r1(ang)})" d="M0 0C${r1(len * 0.25)} ${r1(-len * 0.21)} ${r1(len * 0.75)} ${r1(-len * 0.21)} ${r1(len)} 0C${r1(len * 0.75)} ${r1(len * 0.21)} ${r1(len * 0.25)} ${r1(len * 0.21)} 0 0ZM${r1(len * 0.15)} 0H${r1(len * 0.8)}"/>`;
-      }
-    }
-    // A leaf at the tip.
-    const [tx, ty] = pos(sweep);
-    const [ux, uy] = pos(sweep + 1);
-    const tip = (Math.atan2(uy - ty, ux - tx) * 180) / Math.PI;
-    const tl = L * 0.6;
-    leaves += `<path transform="translate(${r1(tx)} ${r1(ty)}) rotate(${r1(tip)})" d="M0 0C${r1(tl * 0.25)} ${r1(-tl * 0.21)} ${r1(tl * 0.75)} ${r1(-tl * 0.21)} ${r1(tl)} 0C${r1(tl * 0.75)} ${r1(tl * 0.21)} ${r1(tl * 0.25)} ${r1(tl * 0.21)} 0 0Z"/>`;
-  }
-  // The tie at the foot.
-  const tie = `M-4 ${r1(R)}C-10 ${r1(R + 7)} -12 ${r1(R + 12)} -7 ${r1(R + 15)}M4 ${r1(R)}C10 ${r1(R + 7)} 12 ${r1(R + 12)} 7 ${r1(R + 15)}`;
-  return {
-    defs: "",
-    svg: place(
-      x,
-      y,
-      1,
-      `<g fill="none" stroke="${c}" stroke-linecap="round" stroke-linejoin="round"><path d="${stems}" stroke-width="1.1"/><g fill="${fill}" stroke-width=".85">${leaves}</g><path d="${tie}" stroke-width="1"/><ellipse cx="0" cy="${r1(R)}" rx="3.2" ry="2.4" fill="${fill}" stroke-width="1"/></g>`,
-    ),
-  };
-}
-
-/**
  * A lyre: tortoise-shell sound box, two curved arms, the yoke and seven
  * strings. Local box: x -34..34, y 0..104.
  */

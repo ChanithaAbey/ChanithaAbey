@@ -3,29 +3,69 @@
   "login": "ChanithaAbey",
   "hero": {
     "name": "Chanitha Abeygunawardena",
-    "line": "Software engineer and co-founder of Opti5 Labs",
+    "line": "Software engineering undergraduate and co-founder of Opti5 Labs",
     "place": ["Colombo, Sri Lanka", "University of Westminster"]
   },
   "links": [
-    { "kind": "website", "label": "Website", "href": "https://chanitha.com", "alt": "Website: chanitha.com" },
-    { "kind": "linkedin", "label": "LinkedIn", "href": "https://www.linkedin.com/in/chanitha-abeygunawardena", "alt": "LinkedIn: chanitha-abeygunawardena" },
-    { "kind": "email", "label": "Email", "href": "mailto:chanitha.abey22@gmail.com", "alt": "Email: chanitha.abey22@gmail.com" },
-    { "kind": "call", "label": "Book a call", "href": "https://cal.com/chanitha/30min", "alt": "Book a 30 minute call on cal.com" }
+    {
+      "kind": "website",
+      "label": "Website",
+      "href": "https://chanitha.com",
+      "alt": "Website: chanitha.com"
+    },
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/chanitha-abeygunawardena",
+      "alt": "LinkedIn: chanitha-abeygunawardena"
+    },
+    {
+      "kind": "email",
+      "label": "Email",
+      "href": "mailto:chanitha.abey22@gmail.com",
+      "alt": "Email: chanitha.abey22@gmail.com"
+    },
+    {
+      "kind": "call",
+      "label": "Book a call",
+      "href": "https://cal.com/chanitha/30min",
+      "alt": "Book a 30 minute call on cal.com"
+    }
   ],
   "stats": [
-    { "key": "thisYear", "alt": "{n} contributions in {year}", "label": ["Contributions", "in {year}"] },
-    { "key": "streak", "alt": "a current streak of {n} days", "label": ["Current streak", "in days"] },
-    { "key": "publicRepos", "alt": "{n} public repositories", "label": ["Public", "repositories"] },
-    { "key": "stars", "alt": "{n} stars on my repositories", "label": ["Stars on", "my repositories"] },
-    { "key": "mergedPRs", "alt": "{n} pull requests merged into other people's repositories", "label": ["Merged PRs to", "other repositories"] }
+    {
+      "key": "thisYear",
+      "alt": "{n} contributions in {year}",
+      "label": ["Contributions", "in {year}"]
+    },
+    {
+      "key": "streak",
+      "alt": "a current streak of {n} days",
+      "label": ["Current streak", "in days"]
+    },
+    {
+      "key": "publicRepos",
+      "alt": "{n} public repositories",
+      "label": ["Public", "repositories"]
+    },
+    {
+      "key": "stars",
+      "alt": "{n} stars on my repositories",
+      "label": ["Stars on", "my repositories"]
+    },
+    {
+      "key": "mergedPRs",
+      "alt": "{n} pull requests merged into other people's repositories",
+      "label": ["Merged PRs to", "other repositories"]
+    }
   ],
   "about": {
     "title": "About",
     "subtitle": "Know thyself, in brief",
     "paragraphs": [
-      "I'm a software engineer in Colombo, in my second year of BEng Software Engineering at the University of Westminster (IIT).",
-      "I co-founded Opti5 Labs, where we build software for SMEs and our own products.",
-      "I also contribute to open source, including QuantLib, Kubernetes, Apache Arrow and Ollama."
+      "I'm a builder with a passion for problem-solving that stemmed from mathematics, now a software engineering undergraduate at the University of Westminster (IIT).",
+      "I love figuring out how complex systems work, bringing together passionate communities, and proving doubters wrong.",
+      "Along the way I've become a Mathematical Olympiad medallist, a competitive programmer and an open source contributor to QuantLib, Kubernetes, Apache Arrow and Ollama."
     ]
   },
   "work": {
@@ -40,20 +80,28 @@
         "repo": "Ilakiancs/OptiLearn",
         "mark": "lamp",
         "links": [
-          { "kind": "website", "href": "https://opti-learn.com/" },
-          { "kind": "github", "href": "https://github.com/Ilakiancs/OptiLearn" }
+          {
+            "kind": "website",
+            "href": "https://opti-learn.com/"
+          },
+          {
+            "kind": "github",
+            "href": "https://github.com/Ilakiancs/OptiLearn"
+          }
         ]
       },
       {
-        "slug": "opticonvo",
-        "name": "OptiConvo",
-        "category": "Conversational AI",
-        "line": "Practise interviews, pitches and difficult conversations with 14 lifelike AI personas that speak and react in real time.",
-        "repo": "Ilakiancs/OptiConvo",
-        "mark": "mask",
+        "slug": "stock-agent",
+        "name": "AI Agent for Stock Prediction",
+        "category": "Finance · LLM agent",
+        "line": "Links a year of prices for 10,000+ equities to the news, then writes a Buy, Sell or Hold summary with Llama 3.",
+        "repo": "ChanithaAbey/AI-Agent-for-Stock-Prediction",
+        "mark": "scales",
         "links": [
-          { "kind": "website", "href": "https://opticonvo.vercel.app" },
-          { "kind": "github", "href": "https://github.com/Ilakiancs/OptiConvo" }
+          {
+            "kind": "github",
+            "href": "https://github.com/ChanithaAbey/AI-Agent-for-Stock-Prediction"
+          }
         ]
       },
       {
@@ -64,18 +112,33 @@
         "repo": "Opti5-Labs/medusa",
         "mark": "shield",
         "links": [
-          { "kind": "demo", "href": "https://lablab.build/ai-hackathons/ibm-bob-2-hackathon/opti5-labs/medusa" },
-          { "kind": "github", "href": "https://github.com/Opti5-Labs/medusa" }
+          {
+            "kind": "demo",
+            "href": "https://lablab.build/ai-hackathons/ibm-bob-2-hackathon/opti5-labs/medusa"
+          },
+          {
+            "kind": "github",
+            "href": "https://github.com/Opti5-Labs/medusa"
+          }
         ]
       },
       {
-        "slug": "stock-agent",
-        "name": "AI Agent for Stock Prediction",
-        "category": "Finance · LLM agent",
-        "line": "Links a year of prices for 10,000+ equities to the news, then writes a Buy, Sell or Hold summary with Llama 3.",
-        "repo": "ChanithaAbey/AI-Agent-for-Stock-Prediction",
-        "mark": "scales",
-        "links": [{ "kind": "github", "href": "https://github.com/ChanithaAbey/AI-Agent-for-Stock-Prediction" }]
+        "slug": "opticonvo",
+        "name": "OptiConvo",
+        "category": "Conversational AI",
+        "line": "Practise interviews, pitches and difficult conversations with 14 lifelike AI personas that speak and react in real time.",
+        "repo": "Ilakiancs/OptiConvo",
+        "mark": "mask",
+        "links": [
+          {
+            "kind": "website",
+            "href": "https://opticonvo.vercel.app"
+          },
+          {
+            "kind": "github",
+            "href": "https://github.com/Ilakiancs/OptiConvo"
+          }
+        ]
       },
       {
         "slug": "gymbro",
@@ -84,7 +147,12 @@
         "line": "Checks bicep-curl form with YOLOv8 pose and OpenCV: 91% accuracy on 380+ reps across 4 camera angles.",
         "repo": "ChanithaAbey/GymBro",
         "mark": "halteres",
-        "links": [{ "kind": "github", "href": "https://github.com/ChanithaAbey/GymBro" }]
+        "links": [
+          {
+            "kind": "github",
+            "href": "https://github.com/ChanithaAbey/GymBro"
+          }
+        ]
       },
       {
         "slug": "t20-predictor",
@@ -93,7 +161,12 @@
         "line": "Predicted the 2026 tournament from historical T20I data: the winner, 3 of 4 semi-finalists and 73% of group-stage results.",
         "repo": "ChanithaAbey/ICC-Mens-T20-World-Cup-Predictor",
         "mark": "cup",
-        "links": [{ "kind": "github", "href": "https://github.com/ChanithaAbey/ICC-Mens-T20-World-Cup-Predictor" }]
+        "links": [
+          {
+            "kind": "github",
+            "href": "https://github.com/ChanithaAbey/ICC-Mens-T20-World-Cup-Predictor"
+          }
+        ]
       },
       {
         "slug": "topgun",
@@ -103,7 +176,12 @@
         "repo": "ChanithaAbey/TopGun-Infinite-Game",
         "language": "Python",
         "mark": "wings",
-        "links": [{ "kind": "github", "href": "https://github.com/ChanithaAbey/TopGun-Infinite-Game" }]
+        "links": [
+          {
+            "kind": "github",
+            "href": "https://github.com/ChanithaAbey/TopGun-Infinite-Game"
+          }
+        ]
       },
       {
         "slug": "quantlib",
@@ -115,8 +193,14 @@
         "forks": false,
         "mark": "abacus",
         "links": [
-          { "kind": "pr", "href": "https://github.com/lballabio/QuantLib/pull/2739" },
-          { "kind": "github", "href": "https://github.com/lballabio/QuantLib" }
+          {
+            "kind": "pr",
+            "href": "https://github.com/lballabio/QuantLib/pull/2739"
+          },
+          {
+            "kind": "github",
+            "href": "https://github.com/lballabio/QuantLib"
+          }
         ]
       }
     ]
@@ -138,7 +222,18 @@
       {
         "name": "AI and ML",
         "icons": ["ollama", "googlegemini", "paddlepaddle"],
-        "items": ["LLM agents and tool calling", "RAG", "FAISS", "Embeddings", "QLoRA fine-tuning (Unsloth)", "Ollama", "Gemini API", "OpenAI API", "Whisper", "PaddleOCR"]
+        "items": [
+          "LLM agents and tool calling",
+          "RAG",
+          "FAISS",
+          "Embeddings",
+          "QLoRA fine-tuning (Unsloth)",
+          "Ollama",
+          "Gemini API",
+          "OpenAI API",
+          "Whisper",
+          "PaddleOCR"
+        ]
       },
       {
         "name": "Data and vision",
@@ -153,21 +248,24 @@
       {
         "name": "Infrastructure",
         "icons": ["docker", "nginx", "linux", "githubactions", "git", "vercel", "railway", "cloudflare"],
-        "items": ["Docker", "gVisor", "AWS EC2", "nginx", "systemd", "Linux", "GitHub Actions", "Git", "Vercel", "Railway", "Cloudflare", "Azure", "JUnit", "pytest", "Vitest"]
+        "items": [
+          "Docker",
+          "gVisor",
+          "AWS EC2",
+          "nginx",
+          "systemd",
+          "Linux",
+          "GitHub Actions",
+          "Git",
+          "Vercel",
+          "Railway",
+          "Cloudflare",
+          "Azure",
+          "JUnit",
+          "pytest",
+          "Vitest"
+        ]
       }
-    ]
-  },
-  "building": {
-    "title": "What I'm building",
-    "subtitle": "Where most of my days go",
-    "role": "Co-founder",
-    "name": "Opti5 Labs",
-    "line": "A technology consultancy in Colombo. We build custom software for SMEs, and our own products.",
-    "href": "https://www.opti5labs.com",
-    "linkText": "opti5labs.com",
-    "figures": [
-      { "value": "25+", "label": ["Projects", "delivered"] },
-      { "value": "6", "label": ["Service", "areas"] }
     ]
   },
   "activity": {
@@ -182,7 +280,7 @@
   },
   "footer": {
     "label": "Write to me",
-    "line": "Found a bug in something I built? I would like to hear about it.",
+    "line": "Let's build something.",
     "email": "chanitha.abey22@gmail.com"
   }
 }

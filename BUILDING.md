@@ -28,11 +28,10 @@ node scripts/build.mjs
 | `about` | The section's title, italic subtitle and up to three short paragraphs. |
 | `work.items` | One card each, two to a row, in order. `repo` is where the live facts come from; `language` overrides GitHub's guess; `note` adds a fact; `forks: false` hides the fork count. `mark` is the engraving in the corner: `lamp`, `mask`, `shield`, `scales`, `halteres`, `cup`, `wings` or `abacus`. A card with one link gets one wide button; with two, two narrow ones. |
 | `stack.cards` | Six cards. `icons` are Simple Icons slugs, drawn in roundels; `items` are the names listed underneath. |
-| `building` | The Opti5 Labs card and its two figures. |
 | `activity` | The ledger's title, caption and figure labels. |
 | `footer` | The closing line and the address the footer links to. |
 
-Section numerals (I to V) follow the order in `scripts/build.mjs`.
+Section numerals (I to IV) follow the order in `scripts/build.mjs`.
 
 Straight apostrophes in the copy are set as typographic ones. Links, slugs and
 keys are left alone. The build deletes images that are no longer used.
@@ -47,14 +46,11 @@ keys are left alone. The build deletes images that are no longer used.
   The hero is a dark card in both. The tokens are in `scripts/lib/svg.mjs`.
 - Type: Ruigslay for the name only; Cinzel for titles, labels and figures;
   Newsreader for text, and its italic for subtitles.
-- The engravings (owl, amphora, Ionic capital, laurel, lyre, the project marks
-  and the meander) are drawn as SVG line work in `scripts/lib/engravings.mjs`.
+- The engravings (owl, amphora, Ionic capital, lyre, the project marks and
+  the meander) are drawn as SVG line work in `scripts/lib/engravings.mjs`.
 - Tool logos are from Simple Icons (CC0), recoloured. Simple Icons has no mark
   for Java, AWS, Azure or OpenAI, so those are named but not drawn; Java is
   shown with the OpenJDK mark.
-- The Opti5 Labs logo, `art/opti5.webp`, is the portfolio's
-  `assets-src/logos/opti5.png` scaled to 260 px high. The build recolours it to
-  the theme's ink through its alpha channel.
 
 ## Fonts
 
@@ -115,6 +111,5 @@ node scripts/build.mjs
 
 - Every SVG is under 1 MB; the build stops if one is not. A reader downloads one
   version of each picture, about a quarter of `assets/`.
-- No SVG contains a script or loads anything from outside: the logo is a data
-  URI and the text is paths. The only outside image is the profile views
-  counter.
+- No SVG contains a script or loads anything from outside: the text is paths
+  and the art is line work.
