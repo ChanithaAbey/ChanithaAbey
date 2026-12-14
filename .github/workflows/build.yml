@@ -1,0 +1,51 @@
+name: Ledger
+
+# Redraws the contribution ledger (assets/ledger-*.svg) from GitHub's
+# contribution calendar, and commits only when it changed.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 3 * * *" # daily, 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ledger
+  cancel-in-progress: false
+
+jobs:
+  ledger:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # The built-in token is enough. Add a LEDGER_TOKEN secret only if you
+      # want private contributions counted without showing them on the
+      # profile (see BUILDING.md).
+      - name: Fetch the contribution calendar
+        run: node scripts/fetch-activity.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.LEDGER_TOKEN || secrets.GITHUB_TOKEN }}
+
+      # Uses the committed glyph cache: no fonts, no npm install.
+      - name: Redraw the ledger
+        run: node scripts/build.mjs ledger
+
+      - name: Commit if it changed
+        run: |
+          if git diff --quiet -- assets/ledger-light.svg assets/ledger-dark.svg data/activity.json README.md; then
+            echo "The ledger has not changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ledger-light.svg assets/ledger-dark.svg data/activity.json README.md
+          git commit -m "Update the ledger"
+          git push
