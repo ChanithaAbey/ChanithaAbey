@@ -2,15 +2,14 @@
   "name": "chanithaabey-profile",
   "private": true,
   "type": "module",
-  "description": "Builds the SVG column of the GitHub profile README from content.json.",
+  "description": "Builds the SVG pictures of the GitHub profile README from content.json.",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "ledger": "node scripts/ledger.mjs",
-    "art": "node scripts/art.mjs"
+    "live": "node scripts/build.mjs live",
+    "fetch": "node scripts/fetch-activity.mjs"
   },
   "devDependencies": {
     "opentype.js": "^2.0.0",
-    "sharp": "^0.34.0",
-    "wawoff2": "^2.0.1"
+    "simple-icons": "^16.41.0"
   }
 }

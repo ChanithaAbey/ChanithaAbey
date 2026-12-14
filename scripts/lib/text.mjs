@@ -1,9 +1,10 @@
 // Text set as outlined paths, so the SVGs look the same everywhere and need no
 // web fonts. Two sources of glyphs:
 //   - the font files themselves (local builds, through opentype.js), and
-//   - scripts/glyph-cache.json, a small subset written by the local build.
-// The ledger is always set from the cache, so the GitHub Action can redraw it
-// without the font files and without installing anything.
+//   - scripts/glyph-cache.json, the printable ASCII of the text faces, written
+//     by the local build.
+// Everything but the name in the hero is set from the cache, so the GitHub
+// Action can redraw the live images without the fonts or any npm package.
 
 import fs from "node:fs";
 import path from "node:path";
@@ -13,19 +14,26 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 export const ROOT = path.resolve(here, "../..");
 const CACHE = path.join(ROOT, "scripts/glyph-cache.json");
 
-// Where the fonts live on Chanitha's machine. They are not committed.
+// Where the fonts live. The OFL faces (Cinzel and Newsreader) are in fonts/.
+// The display face, Ruigslay, may not be redistributed, so it stays in the
+// portfolio repository next to this one and is never committed here.
 const FONT_DIRS = [
   process.env.FONTS_DIR,
+  path.join(ROOT, "fonts"),
   path.resolve(ROOT, "../portfolio-website/public/fonts"),
   path.resolve(ROOT, "../portfolio-website/assets-src/fonts"),
 ].filter(Boolean);
 
 export const FONT_FILES = {
-  display: "ruigslay/Ruigslay.otf",
-  serif: "Newsreader-Regular.ttf",
-  sans: "switzer/Switzer-Regular.woff2",
-  sansMedium: "switzer/Switzer-Medium.woff2",
+  display: "ruigslay/Ruigslay.otf", // the name in the hero, nothing else
+  caps: "Cinzel-Medium.woff", // titles, labels and figures
+  capsBold: "Cinzel-SemiBold.woff", // project names
+  serif: "Newsreader-Regular.ttf", // body text
+  italic: "Newsreader-Italic.woff", // subtitles
 };
+
+/** Faces set from the glyph cache, so the Action can redraw live images. */
+export const CACHED_FACES = ["caps", "capsBold", "serif", "italic"];
 
 const num = (v) => {
   const r = Math.round(v * 10) / 10;
@@ -99,11 +107,8 @@ function cachedFace(entry) {
 }
 
 async function readFont(opentype, file) {
-  let buf = fs.readFileSync(file);
-  if (file.endsWith(".woff2")) {
-    const { default: wawoff2 } = await import("wawoff2");
-    buf = Buffer.from(await wawoff2.decompress(buf));
-  }
+  // OTF, TTF or WOFF; opentype.js reads all three.
+  const buf = fs.readFileSync(file);
   return opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
 }
 

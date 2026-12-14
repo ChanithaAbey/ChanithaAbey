@@ -1,7 +1,8 @@
-name: Ledger
+name: Live figures
 
-# Redraws the contribution ledger (assets/ledger-*.svg) from GitHub's
-# contribution calendar, and commits only when it changed.
+# Redraws the live images every day: the stat row, the project cards (their
+# language, stars and forks) and the activity ledger, and their alt text in
+# README.md. Commits only when something changed.
 on:
   push:
     branches: [main]
@@ -13,11 +14,11 @@ permissions:
   contents: write
 
 concurrency:
-  group: ledger
+  group: live-figures
   cancel-in-progress: false
 
 jobs:
-  ledger:
+  live:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -29,23 +30,23 @@ jobs:
       # The built-in token is enough. Add a LEDGER_TOKEN secret only if you
       # want private contributions counted without showing them on the
       # profile (see BUILDING.md).
-      - name: Fetch the contribution calendar
+      - name: Fetch the figures
         run: node scripts/fetch-activity.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.LEDGER_TOKEN || secrets.GITHUB_TOKEN }}
 
       # Uses the committed glyph cache: no fonts, no npm install.
-      - name: Redraw the ledger
-        run: node scripts/build.mjs ledger
+      - name: Redraw the live images
+        run: node scripts/build.mjs live
 
-      - name: Commit if it changed
+      - name: Commit if anything changed
         run: |
-          if git diff --quiet -- assets/ledger-light.svg assets/ledger-dark.svg data/activity.json README.md; then
-            echo "The ledger has not changed."
+          if git diff --quiet -- assets data README.md; then
+            echo "Nothing has changed."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/ledger-light.svg assets/ledger-dark.svg data/activity.json README.md
-          git commit -m "Update the ledger"
+          git add assets data README.md
+          git commit -m "Update the live figures"
           git push
