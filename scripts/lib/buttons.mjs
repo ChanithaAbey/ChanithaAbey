@@ -54,7 +54,8 @@ export function projectButton(t, f, item, link, { narrow, span }) {
   const lw = measure(f.caps, label, size, tracking);
   // A card's only link also names the repository, if there is room for it.
   const room = w - 2 * ins - 2 * 40 - (iconW + gap + lw);
-  const extra = !narrow && span === "h" ? [item.repo, item.repo.split("/")[1]].find((r) => measure(f.italic, r, 15) + 22 <= room) : null;
+  const where = link.kind === "github" && item.repo ? [item.repo, item.repo.split("/")[1]] : [new URL(link.href).host.replace(/^www\./, "")];
+  const extra = !narrow && span === "h" ? where.find((r) => measure(f.italic, r, 15) + 22 <= room) : null;
   const ew = extra ? measure(f.italic, extra, 15) + 22 : 0;
   const groupW = iconW + gap + lw + ew;
   let x = w / 2 - groupW / 2;

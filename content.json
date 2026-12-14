@@ -127,18 +127,14 @@
         "name": "OptiConvo",
         "category": "Conversational AI",
         "line": "Practise interviews, pitches and difficult conversations with 14 lifelike AI personas that speak and react in real time.",
-        "repo": "Ilakiancs/OptiConvo",
         "mark": "mask",
         "links": [
           {
             "kind": "website",
             "href": "https://opticonvo.vercel.app"
-          },
-          {
-            "kind": "github",
-            "href": "https://github.com/Ilakiancs/OptiConvo"
           }
-        ]
+        ],
+        "language": "TypeScript"
       },
       {
         "slug": "gymbro",

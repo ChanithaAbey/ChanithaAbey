@@ -17,7 +17,7 @@ if (!token) {
 }
 
 const login = content.login;
-const repos = content.work.items.map((p) => p.repo);
+const repos = content.work.items.map((p) => p.repo).filter(Boolean);
 const alias = (i) => `r${i}`;
 const repoFields = repos
   .map((full, i) => {
@@ -52,10 +52,22 @@ const res = await fetch("https://api.github.com/graphql", {
   }),
 });
 const json = await res.json();
-if (!res.ok || json.errors) {
+// A repository the token cannot see (private, renamed, deleted) is not fatal:
+// its card keeps the figures it had. Any other error is.
+const errors = json.errors ?? [];
+const repoMissing = (e) => e.type === "NOT_FOUND" && /^r\d+$/.test(e.path?.[0] ?? "");
+for (const e of errors.filter(repoMissing)) console.warn(`Skipping ${repos[Number(e.path[0].slice(1))]}: ${e.message}`);
+if (!res.ok || !json.data?.user || errors.some((e) => !repoMissing(e))) {
   console.error(JSON.stringify(json.errors ?? json, null, 2));
   process.exit(1);
 }
+const previous = (() => {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(ROOT, "data/activity.json"), "utf8")).repos ?? {};
+  } catch {
+    return {};
+  }
+})();
 
 const user = json.data.user;
 const cal = user.contributionsCollection.contributionCalendar;
@@ -87,7 +99,7 @@ const activity = {
   repos: Object.fromEntries(
     repos.map((full, k) => {
       const r = json.data[alias(k)];
-      return [full, r ? { language: r.primaryLanguage?.name ?? null, stars: r.stargazerCount, forks: r.forkCount } : null];
+      return [full, r ? { language: r.primaryLanguage?.name ?? null, stars: r.stargazerCount, forks: r.forkCount } : previous[full] ?? null];
     }),
   ),
 };

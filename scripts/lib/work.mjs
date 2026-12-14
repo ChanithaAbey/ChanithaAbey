@@ -124,6 +124,7 @@ export function cardAlt(item, data) {
   if (item.note) bits.push(item.note.replace(/^PR/, "pull request"));
   if (r.stars != null) bits.push(plural(r.stars, "star", "stars"));
   if (r.forks != null && item.forks !== false) bits.push(plural(r.forks, "fork", "forks"));
-  return `${item.name}. ${item.category.replace(" · ", ", ")}. ${item.line} On GitHub: ${bits.join(", ")}.`;
+  const facts = item.repo ? `On GitHub: ${bits.join(", ")}.` : bits.length ? `Written in ${bits.join(", ")}.` : "";
+  return `${item.name}. ${item.category.replace(" · ", ", ")}. ${item.line} ${facts}`.trim();
 }
 
