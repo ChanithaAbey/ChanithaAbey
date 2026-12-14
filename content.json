@@ -1,0 +1,278 @@
+{
+  "site": "https://chanitha.com",
+  "login": "ChanithaAbey",
+  "sky": {
+    "name": [
+      "Chanitha",
+      "Abeygunawardena"
+    ],
+    "line": "Sri Lankan software engineer and second-year BEng (Hons) Software Engineering undergraduate at the University of Westminster (IIT).",
+    "alt": "Chanitha Abeygunawardena, written large across a blue sky between two marble columns. Below the name: Sri Lankan software engineer and second-year BEng (Hons) Software Engineering undergraduate at the University of Westminster (IIT)."
+  },
+  "about": {
+    "title": "About",
+    "paragraphs": [
+      "I started my degree at sixteen on the IIT Achiever's Scholarship.",
+      "I co-founded Opti5 Labs, where we build custom software for SMEs and our own products, including YarnOS.",
+      "I contribute to open source, including QuantLib, Kubernetes, Apache Arrow and Ollama."
+    ],
+    "link": "https://chanitha.com"
+  },
+  "achievements": {
+    "title": "Achievements",
+    "items": [
+      {
+        "title": "Southeast Asian Mathematical Olympiad",
+        "meta": "Bronze Medallist 2020 · Global Finalist and Merit Award 2021"
+      },
+      {
+        "title": "1st Place in Track: Cursor Colombo Buildathon",
+        "meta": "Beyond Presence Track Winner | Opti5 Labs"
+      },
+      {
+        "title": "Google DeepMind Feature",
+        "meta": "Google DeepMind | Awesome Gemma"
+      },
+      {
+        "title": "IIT Excellence Award 2026: National Gold",
+        "meta": "Informatics Institute of Technology"
+      },
+      {
+        "title": "IIT Achiever's Scholarship",
+        "meta": "Informatics Institute of Technology"
+      },
+      {
+        "title": "Dean's List",
+        "meta": "Informatics Institute of Technology | University of Westminster"
+      },
+      {
+        "title": "Academic Distinction and Scholarship",
+        "meta": "Pearson Edexcel | Lyceum International Schools"
+      },
+      {
+        "title": "Gold Award for Academic Excellence",
+        "meta": "Lyceum International Schools"
+      },
+      {
+        "title": "Cardinal Member",
+        "meta": "Scarlet Fellows"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "items": [
+      {
+        "name": "OptiLearn",
+        "line": "Offline AI tutoring and live translation on one teacher laptop",
+        "links": [
+          {
+            "label": "Case study",
+            "href": "https://chanitha.com/work/optilearn"
+          },
+          {
+            "label": "Live",
+            "href": "https://opti-learn.com/"
+          },
+          {
+            "label": "Code",
+            "href": "https://github.com/Ilakiancs/OptiLearn"
+          }
+        ]
+      },
+      {
+        "name": "YarnOS",
+        "line": "Quality assurance for apparel factories, with computer vision",
+        "links": [
+          {
+            "label": "Case study",
+            "href": "https://chanitha.com/work/yarnos"
+          },
+          {
+            "label": "Live",
+            "href": "https://yarn-os.com"
+          }
+        ]
+      },
+      {
+        "name": "OptiConvo",
+        "line": "Practise hard conversations with 14 lifelike AI personas",
+        "links": [
+          {
+            "label": "Case study",
+            "href": "https://chanitha.com/work/opticonvo"
+          },
+          {
+            "label": "Code",
+            "href": "https://github.com/Ilakiancs/OptiConvo"
+          }
+        ]
+      },
+      {
+        "name": "Medusa",
+        "line": "Reproduce a repo's bugs in a sandbox and test AI fixes",
+        "links": [
+          {
+            "label": "Case study",
+            "href": "https://chanitha.com/work/medusa"
+          },
+          {
+            "label": "Demo",
+            "href": "https://lablab.build/ai-hackathons/ibm-bob-2-hackathon/opti5-labs/medusa"
+          },
+          {
+            "label": "Code",
+            "href": "https://github.com/Opti5-Labs/medusa"
+          }
+        ]
+      },
+      {
+        "name": "QuantLib Fix",
+        "line": "Two fixes to American option pricing, merged upstream",
+        "links": [
+          {
+            "label": "Case study",
+            "href": "https://chanitha.com/work/quantlib"
+          },
+          {
+            "label": "PR",
+            "href": "https://github.com/lballabio/QuantLib/pull/2739"
+          }
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "cards": [
+      {
+        "name": "Languages",
+        "items": [
+          "Python",
+          "Java",
+          "C++",
+          "TypeScript",
+          "JavaScript",
+          "Rust",
+          "Go",
+          "SQL",
+          "HTML/CSS"
+        ]
+      },
+      {
+        "name": "Backend and Web",
+        "items": [
+          "FastAPI",
+          "Fastify",
+          "Node.js",
+          "Express",
+          "Spring Boot",
+          "ASP.NET Core",
+          "React",
+          "Next.js",
+          "Vite",
+          "Pydantic",
+          "Zustand",
+          "Tailwind CSS",
+          "JavaFX",
+          "Electron"
+        ]
+      },
+      {
+        "name": "AI and ML",
+        "items": [
+          "LLM agents and tool calling",
+          "RAG",
+          "FAISS",
+          "embeddings",
+          "QLoRA fine-tuning (Unsloth)",
+          "Ollama",
+          "Gemini API",
+          "OpenAI API",
+          "Whisper",
+          "PaddleOCR",
+          "Classical ML (scikit-learn)"
+        ]
+      },
+      {
+        "name": "Data and Vision",
+        "items": [
+          "Pandas",
+          "NumPy",
+          "scikit-learn",
+          "XGBoost",
+          "Matplotlib",
+          "OpenCV",
+          "PyTorch",
+          "YOLOv8 Pose",
+          "YOLOX",
+          "PatchCore"
+        ]
+      },
+      {
+        "name": "Storage",
+        "items": [
+          "PostgreSQL (Supabase)",
+          "MySQL",
+          "MariaDB",
+          "SQLite",
+          "Redis"
+        ]
+      },
+      {
+        "name": "Infrastructure",
+        "items": [
+          "Docker",
+          "gVisor",
+          "AWS EC2",
+          "nginx",
+          "systemd",
+          "Linux",
+          "GitHub Actions",
+          "Git",
+          "Vercel",
+          "Railway",
+          "Cloudflare",
+          "Azure",
+          "JUnit",
+          "pytest",
+          "Vitest"
+        ]
+      }
+    ]
+  },
+  "ledger": {
+    "caption": "One key for each week of the last year",
+    "figures": [
+      "Contributions in the last year",
+      "Current streak in days",
+      "Public repositories"
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "line": "Write to me, or book half an hour.",
+    "links": [
+      {
+        "kind": "Website",
+        "text": "chanitha.com",
+        "href": "https://chanitha.com"
+      },
+      {
+        "kind": "LinkedIn",
+        "text": "linkedin.com/in/chanitha-abeygunawardena",
+        "href": "https://www.linkedin.com/in/chanitha-abeygunawardena"
+      },
+      {
+        "kind": "Email",
+        "text": "chanitha.abey22@gmail.com",
+        "href": "mailto:chanitha.abey22@gmail.com"
+      },
+      {
+        "kind": "Book a call",
+        "text": "cal.com/chanitha/30min",
+        "href": "https://cal.com/chanitha/30min"
+      }
+    ]
+  }
+}
