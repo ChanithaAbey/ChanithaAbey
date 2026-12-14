@@ -1,4 +1,4 @@
-// Buttons: the four links under the hero, and the links under each project
+// Buttons: the links under the hero, and the links under each project
 // card. Each is a small panel with two rules, a line icon and a label.
 import { siGithub } from "simple-icons";
 import { W, NW, INSET, doc, r1 } from "./svg.mjs";

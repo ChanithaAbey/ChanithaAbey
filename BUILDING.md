@@ -23,7 +23,7 @@ node scripts/build.mjs
 | Key | What it draws |
 | --- | --- |
 | `hero` | The dark card at the top: the name, one line, and `place` (two parts). |
-| `links` | The four buttons under the hero. `kind` picks the icon. |
+| `links` | The buttons under the hero. `kind` picks the icon. |
 | `stats` | The five figures under small capitals. `key` is a field of `data/activity.json`; `{year}` in a label becomes the current year. |
 | `about` | The section's title, italic subtitle and up to three short paragraphs. |
 | `work.items` | One card each, two to a row, in order. `repo` is where the live facts come from (leave it out if the repository is private, as for OptiConvo: the Action cannot read it, and readers could not open it); `language` overrides GitHub's guess; `note` adds a fact; `forks: false` hides the fork count. `mark` is the engraving in the corner: `lamp`, `mask`, `shield`, `scales`, `halteres`, `cup`, `wings` or `abacus`. A card with one link gets one wide button; with two, two narrow ones. |

@@ -24,12 +24,6 @@
       "label": "Email",
       "href": "mailto:chanitha.abey22@gmail.com",
       "alt": "Email: chanitha.abey22@gmail.com"
-    },
-    {
-      "kind": "call",
-      "label": "Book a call",
-      "href": "https://cal.com/chanitha/30min",
-      "alt": "Book a 30 minute call on cal.com"
     }
   ],
   "stats": [

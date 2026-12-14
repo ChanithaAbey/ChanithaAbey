@@ -5,8 +5,7 @@
 <p align="center">
 <a href="https://chanitha.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" alt="Website: chanitha.com" height="40"></picture></a>&nbsp;
 <a href="https://www.linkedin.com/in/chanitha-abeygunawardena"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn: chanitha-abeygunawardena" height="40"></picture></a>&nbsp;
-<a href="mailto:chanitha.abey22@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" alt="Email: chanitha.abey22@gmail.com" height="40"></picture></a>&nbsp;
-<a href="https://cal.com/chanitha/30min"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-call-dark.svg"><img src="assets/link-call-light.svg" alt="Book a 30 minute call on cal.com" height="40"></picture></a>
+<a href="mailto:chanitha.abey22@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" alt="Email: chanitha.abey22@gmail.com" height="40"></picture></a>
 </p>
 
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-narrow.svg"><source media="(max-width: 600px)" srcset="assets/stats-light-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" alt="GitHub in figures: 581 contributions in 2026, a current streak of 10 days, 19 public repositories, 67 stars on my repositories and 25 pull requests merged into other people’s repositories." width="100%"></picture>
