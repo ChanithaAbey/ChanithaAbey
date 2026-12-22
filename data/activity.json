@@ -2,7 +2,7 @@
  "total": 744,
  "year": 2026,
  "thisYear": 742,
- "streak": 18,
+ "streak": 0,
  "publicRepos": 19,
  "stars": 64,
  "mergedPRs": 25,
@@ -94,7 +94,7 @@
   },
   "lballabio/QuantLib": {
    "language": "C++",
-   "stars": 7945,
+   "stars": 7949,
    "forks": 2439
   }
  }
